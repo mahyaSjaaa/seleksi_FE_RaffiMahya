@@ -1,0 +1,323 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
+  ],
+  "transaksi": [
+    {
+      "id": "fa4a",
+      "productId": "9",
+      "name": "Paket Gaming Pro",
+      "size": "25GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "12fe",
+      "productId": "2",
+      "name": "Paket Harian Hemat",
+      "size": "1GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "bd3e",
+      "productId": "13",
+      "name": "Paket Mingguan Combo",
+      "size": "10GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "751d",
+      "productId": "6",
+      "name": "Paket Malam Puas",
+      "size": "20GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "1f4f",
+      "productId": "4",
+      "name": "Paket Streaming Spesial",
+      "size": "15GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "101b",
+      "productId": "7",
+      "name": "Paket Combo Hemat",
+      "size": "8GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "4aac",
+      "productId": "6",
+      "name": "Paket Malam Puas",
+      "size": "20GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "18d0",
+      "productId": "8",
+      "name": "Paket Unlimited Gaming",
+      "size": "12GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "6ff8",
+      "productId": "4",
+      "name": "Paket Streaming Spesial",
+      "size": "15GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "6854",
+      "productId": "3",
+      "name": "Paket Mingguan Sosial Media",
+      "size": "5GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "e605",
+      "productId": "2",
+      "name": "Paket Harian Hemat",
+      "size": "1GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "6060",
+      "productId": "1",
+      "name": "Paket Awal Bulan",
+      "size": "10GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "766e",
+      "productId": "1",
+      "name": "Paket Awal Bulan",
+      "size": "10GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "2078",
+      "productId": "4",
+      "name": "Paket Streaming Spesial",
+      "size": "15GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "71ac",
+      "productId": "2",
+      "name": "Paket Harian Hemat",
+      "size": "1GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    },
+    {
+      "id": "67a7",
+      "productId": "2",
+      "name": "Paket Harian Hemat",
+      "size": "1GB",
+      "tanggal": "25 september 2025",
+      "status": "berhasil"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "user1",
+      "password": "12345678",
+      "no": "089666823165",
+      "sisahPaket": {
+        "durasi": "7 Hari",
+        "kuotaUtama": "2GB",
+        "kuotaLainnya": {
+          "youtube": "30GB",
+          "chat": "30GB"
+        }
+      }
+    },
+    {
+      "id": "2",
+      "name": "user2",
+      "password": "12345678",
+      "no": "089666823165",
+      "sisahPaket": {
+        "durasi": "7 Hari",
+        "kuotaUtama": "2GB",
+        "kuotaLainnya": {
+          "youtube": "30GB",
+          "chat": "30GB"
+        }
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Paket Awal Bulan",
+      "size": "10GB",
+      "active": "30 Hari",
+      "desc": "Nonton YouTube sampai puas",
+      "type": "spesial",
+      "price": "35.000"
+    },
+    {
+      "id": "2",
+      "name": "Paket Harian Hemat",
+      "size": "1GB",
+      "active": "1 Hari",
+      "desc": "Internet cepat seharian penuh",
+      "type": "biasa",
+      "price": "5.000"
+    },
+    {
+      "id": "3",
+      "name": "Paket Mingguan Sosial Media",
+      "size": "5GB",
+      "active": "7 Hari",
+      "desc": "Akses bebas ke WhatsApp, Instagram, dan TikTok",
+      "type": "biasa",
+      "price": "15.000"
+    },
+    {
+      "id": "4",
+      "name": "Paket Streaming Spesial",
+      "size": "15GB",
+      "active": "30 Hari",
+      "desc": "Streaming tanpa gangguan di Netflix & YouTube",
+      "type": "spesial",
+      "price": "55.000"
+    },
+    {
+      "id": "5",
+      "name": "Paket Chat Unlimited",
+      "size": "3GB",
+      "active": "14 Hari",
+      "desc": "Chat tanpa henti di WhatsApp dan Telegram",
+      "type": "biasa",
+      "price": "10.000"
+    },
+    {
+      "id": "6",
+      "name": "Paket Malam Puas",
+      "size": "20GB",
+      "active": "30 Hari",
+      "desc": "Khusus malam hari, internet ngebut",
+      "type": "spesial",
+      "price": "30.000"
+    },
+    {
+      "id": "7",
+      "name": "Paket Combo Hemat",
+      "size": "8GB",
+      "active": "30 Hari",
+      "desc": "Kuota utama + kuota chat dan sosmed",
+      "type": "biasa",
+      "price": "27.000"
+    },
+    {
+      "id": "8",
+      "name": "Paket Unlimited Gaming",
+      "size": "12GB",
+      "active": "30 Hari",
+      "desc": "Main game tanpa lag di ML, FF, dan PUBG",
+      "type": "spesial",
+      "price": "45.000"
+    },
+    {
+      "id": "9",
+      "name": "Paket Pelajar",
+      "size": "6GB",
+      "active": "30 Hari",
+      "desc": "Akses e-learning dan Google Meet lancar",
+      "type": "biasa",
+      "price": "20.000"
+    },
+    {
+      "id": "10",
+      "name": "Paket Super Streaming",
+      "size": "25GB",
+      "active": "30 Hari",
+      "desc": "Streaming full HD tanpa buffering",
+      "type": "spesial",
+      "price": "70.000"
+    },
+    {
+      "id": "11",
+      "name": "Paket Harian Super Cepat",
+      "size": "2GB",
+      "active": "1 Hari",
+      "desc": "Download dan streaming seharian cepat",
+      "type": "biasa",
+      "price": "7.000"
+    },
+    {
+      "id": "12",
+      "name": "Paket Bulanan Premium",
+      "size": "50GB",
+      "active": "30 Hari",
+      "desc": "Kuota besar untuk semua kebutuhan digital",
+      "type": "spesial",
+      "price": "120.000"
+    },
+    {
+      "id": "13",
+      "name": "Paket Mingguan Combo",
+      "size": "10GB",
+      "active": "7 Hari",
+      "desc": "Kuota utama dan bonus aplikasi",
+      "type": "biasa",
+      "price": "25.000"
+    },
+    {
+      "id": "14",
+      "name": "Paket Sosial Media Spesial",
+      "size": "20GB",
+      "active": "30 Hari",
+      "desc": "Streaming dan upload konten tanpa batas",
+      "type": "spesial",
+      "price": "60.000"
+    },
+    {
+      "id": "15",
+      "name": "Paket Internet Keluarga",
+      "size": "30GB",
+      "active": "30 Hari",
+      "desc": "Kuota bersama untuk seluruh keluarga",
+      "type": "biasa",
+      "price": "85.000"
+    }
+  ]
+}
